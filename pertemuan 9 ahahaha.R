@@ -9,7 +9,7 @@ sd(mtcars$mpg)
 var(mtcars$cyl)
 boxplot(mtcars$mpg)
 boxplot(mtcars$cyl)
-
+mtcars$cyl
 
 #merge dataset
 c <- data.frame(
